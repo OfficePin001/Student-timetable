@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Student Timetable</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <main class="auth-container">
+    <section class="auth-card">
+
+      <div class="logo">🎓</div>
+
+      <h1>Create Account</h1>
+      <p class="subtitle">
+        Join us and organize your academic schedule.
+      </p>
+
+      <form id="register-form">
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            placeholder="Enter your full name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="institution">Name of Institution</label>
+          <input
+            type="text"
+            id="institution"
+            placeholder="e.g. University of Lagos"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="faculty">Name of Faculty</label>
+          <input
+            type="text"
+            id="faculty"
+            placeholder="e.g. Faculty of Engineering"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="At least 8 characters"
+            minlength="8"
+            required
+          >
+        </div>
+
+        <button type="submit" id="register-btn">
+          Create Account
+        </button>
+
+        <p id="register-message" class="message"></p>
+
+      </form>
+
+      <p class="auth-switch">
+        Already have an account?
+        <a href="login.html">Login</a>
+      </p>
+
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

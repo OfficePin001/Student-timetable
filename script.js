@@ -1,4 +1,4 @@
-const API_BASE = "https://student-timetable-backend-api.onrender.com/api/auth";
+const API_BASE = "https://student-timetable-backend-api.onrender.com/api";
 
 let subjects = [];
 let days = [];

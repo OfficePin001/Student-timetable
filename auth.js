@@ -1,5 +1,5 @@
 
-const API_BASE = "https://student-timetable-backend-api.onrender.com/api/auth";
+const API_BASE = "https://student-timetable-backend-api.onrender.com/api";
 
 const registerForm = document.querySelector("#register-form");
 const loginForm = document.querySelector("#login-form");

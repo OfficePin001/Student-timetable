@@ -120,7 +120,7 @@ try {
       message.className = "message success";
 
       setTimeout(() => {
-        window.location.href = "index.html";
+        window.location.href = "dash.html";
       }, 700);
 
     } catch (error) {

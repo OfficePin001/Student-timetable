@@ -28,5 +28,21 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ], 
+"screenshots": [
+  {
+    "src": "/screenshots/login.png",
+    "sizes": "1080x1920",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Student Login"
+  },
+  {
+    "src": "/screenshots/dashboard.png",
+    "sizes": "1080x1920",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "Timetable Dashboard"
+  }
+] 
 }

@@ -58,7 +58,7 @@
       "name": "Open Timetable",
       "short_name": "Timetable",
       "description": "Open your timetable dashboard",
-      "url": "/dash.html",
+      "url": "/index.html",
       "icons": [
         {
           "src": "/icon-192.png",

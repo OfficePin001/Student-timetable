@@ -31,16 +31,16 @@
   ], 
 "screenshots": [
   {
-    "src": "/screenshots/login.png",
+    "src": "/screenshots/login.jpg",
     "sizes": "1080x1920",
-    "type": "image/png",
+    "type": "image/jpeg",
     "form_factor": "narrow",
     "label": "Student Login"
   },
   {
-    "src": "/screenshots/dashboard.png",
+    "src": "/screenshots/dashboard.jpg",
     "sizes": "1080x1920",
-    "type": "image/png",
+    "type": "image/jpeg",
     "form_factor": "narrow",
     "label": "Timetable Dashboard"
   }

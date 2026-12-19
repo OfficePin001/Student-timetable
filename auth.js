@@ -1,5 +1,5 @@
 
-const API_BASE = "https://student-timetable-backend-api.onrender.com/api";
+const API_BASE = "https://student-timetable-backend-api.onrender.com/api/auth";
 
 const registerForm = document.querySelector("#register-form");
 const loginForm = document.querySelector("#login-form");
@@ -25,7 +25,7 @@ if (registerForm) {
     message.textContent = "";
 
     try {
-      const response = await fetch(`${API_BASE}/auth/register`, {
+      const response = await fetch(`${API_BASE}/register`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -89,7 +89,7 @@ if (loginForm) {
     message.textContent = "";
 
     try {
-      const response = await fetch(`${API_BASE}/auth/login`, {
+      const response = await fetch(`${API_BASE}/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

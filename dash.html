@@ -153,6 +153,23 @@
     </footer>
 
 </main>
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("/service-worker.js")
+            .then(() => {
+                console.log("PWA successfully registered");
+            })
+            .catch(error => {
+                console.error("PWA registration failed:", error);
+            });
+    });
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
 
 <script src="script.js"></script>
 </body>

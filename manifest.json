@@ -5,16 +5,22 @@
   "short_name": "Student Timetable",
   "description": "Generate, manage and access your school timetable easily.",
   "lang": "en",
+  "dir": "ltr",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
   "orientation": "portrait",
   "theme_color": "#087BBF",
   "background_color": "#FFFFFF",
+
   "categories": [
     "education",
     "productivity"
   ],
+
   "icons": [
     {
       "src": "/icon-192.png",
@@ -28,21 +34,49 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ], 
-"screenshots": [
-  {
-    "src": "/screenshots/login.jpg",
-    "sizes": "1080x1920",
-    "type": "image/jpeg",
-    "form_factor": "narrow",
-    "label": "Student Login"
-  },
-  {
-    "src": "/screenshots/dashboard.jpg",
-    "sizes": "1080x1920",
-    "type": "image/jpeg",
-    "form_factor": "narrow",
-    "label": "Timetable Dashboard"
-  }
-] 
+  ],
+
+  "screenshots": [
+    {
+      "src": "/screenshots/login.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Student Login"
+    },
+    {
+      "src": "/screenshots/dashboard.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Timetable Dashboard"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "Open Timetable",
+      "short_name": "Timetable",
+      "description": "Open your timetable dashboard",
+      "url": "/dash.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Register Account",
+      "short_name": "Register",
+      "description": "Create a student account",
+      "url": "/register.html",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
 }

@@ -420,33 +420,122 @@ footer p {
     }
 }
 
-/* PRINT */
+/* PRINT AND PDF */
+
+@page {
+    size: A4 landscape;
+    margin: 10mm;
+}
 
 @media print {
 
+    html,
     body {
-        background: white;
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        background: white !important;
+        color: #14213b !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .container {
+        width: 100%;
+        max-width: none;
+        margin: 0;
         padding: 0;
     }
 
-    .hero {
-        box-shadow: none;
-    }
+    /* Hide setup and unnecessary sections */
 
-    .panel,
-    .actions,
+    .container > .panel:not(.schedule),
     .statistics,
+    .actions,
     footer {
         display: none !important;
     }
 
-    .schedule {
-        box-shadow: none;
-        border: 1px solid #333;
+    /* Keep the main heading */
+
+    .hero {
+        display: flex !important;
+        background: white !important;
+        color: #14213b !important;
+        border: 1px solid #777;
+        box-shadow: none !important;
+        margin-bottom: 12px;
+        padding: 12px;
+        border-radius: 8px;
     }
 
-    th, td {
-        font-size: 11px;
-        padding: 8px;
+    .hero p {
+        color: #444 !important;
+    }
+
+    /* Show the timetable */
+
+    .schedule,
+    .schedule.panel {
+        display: block !important;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: white !important;
+        border: 1px solid #333;
+        border-radius: 0;
+        box-shadow: none !important;
+        overflow: visible !important;
+        break-inside: avoid;
+    }
+
+    .schedule-heading {
+        background: #e8edf8 !important;
+        color: #14213b !important;
+        border-bottom: 2px solid #333;
+        padding: 12px;
+    }
+
+    .class-name {
+        color: #14213b !important;
+        padding: 10px;
+    }
+
+    .table-container {
+        overflow: visible !important;
+        width: 100%;
+    }
+
+    table {
+        width: 100% !important;
+        min-width: 0 !important;
+        border-collapse: collapse;
+        table-layout: fixed;
+    }
+
+    th,
+    td {
+        border: 1px solid #555 !important;
+        padding: 9px 5px;
+        font-size: 10px;
+        color: #14213b !important;
+        overflow-wrap: anywhere;
+    }
+
+    th {
+        background: #e8edf8 !important;
+    }
+
+    .day-cell {
+        background: #c9f1ff !important;
+    }
+
+    tr {
+        break-inside: avoid;
+    }
+
+    button {
+        display: none !important;
     }
 }

@@ -483,7 +483,7 @@ document.getElementById("className")
 .addEventListener("input", function() {
 
     document.getElementById("displayClass").textContent =
-        this.value.trim() ? "Class: " + this.value.trim() : "";
+        this.value.trim() ? "Department: " + this.value.trim() : "";
 
 });
 

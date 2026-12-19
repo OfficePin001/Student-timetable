@@ -316,7 +316,7 @@ document.getElementById("generate")
         document.getElementById("className").value.trim();
 
     if (!className) {
-        showMessage("Enter a class name.");
+        showMessage("Enter a department name.");
         return;
     }
 
@@ -383,7 +383,7 @@ document.getElementById("generate")
     });
 
     document.getElementById("displayClass").textContent =
-        "Class: " + className;
+        "Department: " + className;
 
     renderTimetable();
 

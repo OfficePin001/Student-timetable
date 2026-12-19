@@ -1,0 +1,32 @@
+
+{
+  "id": "/",
+  "name": "Student Timetable Generator",
+  "short_name": "Student Timetable",
+  "description": "Generate, manage and access your school timetable easily.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#087BBF",
+  "background_color": "#FFFFFF",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
